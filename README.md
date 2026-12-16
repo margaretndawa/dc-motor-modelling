@@ -23,6 +23,8 @@ Open the repository folder in MATLAB and run `Lab2_main`. The script reads the C
 
 The Simulink portion requires MATLAB and Simulink. The model-builder function is named `build_lab2_simulink` but is stored in `Lab2_simulink.m`; the filename needs to match the function name before the runner can invoke it normally. Run the model builder only in a working copy, as it replaces any existing `lab2_motor_model.slx` file.
 
+The numerical simulation starts from zero angular velocity, current and angular position, integrates over 0–1 s, and uses input settings of 10–50% in 5 percentage-point increments (relative to the 9 V maximum). The exported parameter table is `lab2_graphs/lab2_parameters.csv`.
+
 ## Status and limitations
 
 Coursework using a simplified motor model without an explicit load or friction term. Simulation outputs have not been independently rerun or validated as part of this documentation update.
